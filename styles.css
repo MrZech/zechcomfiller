@@ -15,7 +15,7 @@
 body { margin: 0; }
 a { color: inherit; text-underline-offset: 0.2em; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 2px; }
-::selection { background: #e1cdec; color: var(--ink); }
+::selection { background: #e1cdec21; color: var(--ink); }
 
 .page {
   width: min(100% - 112px, 960px);
@@ -76,7 +76,7 @@ h1 {
 .work-details dt { margin-bottom: 6px; font-size: 14px; font-weight: 600; }
 .work-details dd { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
 .home-note { font-size: 15px; }
-.referral { padding: 28px; background: #ede5f3; border-radius: 4px; }
+.referral { padding: 28px; background: #ede5f325; border-radius: 4px; }
 .referral h3 { margin: 0 0 14px; font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-weight: 400; line-height: 1.2; letter-spacing: -0.025em; }
 .referral .body-copy { font-size: 15px; }
 .profile-link { display: inline-block; margin-top: 24px; color: var(--accent); font-size: 14px; font-weight: 500; text-decoration-thickness: 1px; text-decoration-color: #b09ac2; }
